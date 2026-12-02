@@ -11,7 +11,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-fireCrawl = 'fc-a2b259bac59644d4a58c8beb33d27ac8'
+fireCrawl = os.getenv("FIRECRAWL_API_KEY")
 
 app = Flask(__name__)
 from flask_cors import CORS
